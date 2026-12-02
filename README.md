@@ -1,172 +1,159 @@
-# 👋 Hi, I'm Parv Arhatia
-### 💻 Software Developer | DSA | Backend | System Design
+<div align="center">
 
-I’m a developer who enjoys **solving algorithmic problems, building software, and understanding how systems work under the hood**.
+# 👋 Hey, I'm Parv Arhatia
 
-- 🧠 Strong focus on **Data Structures & Algorithms**
-- 🏗️ Currently learning **System Design & scalable architectures**
-- ⚙️ Interested in **Backend & Full-Stack Development**
-- 🚀 Building projects while continuously improving my problem-solving skills
-- 💡 I like turning complex problems into simple, efficient solutions
+### Software Developer · Systems · Backend · Open Source
+
+**I build things, break things, understand why they broke — and then make them better.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parv-arhatia/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/parvarh26)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/parvarh26)
+
+</div>
 
 ---
+
+## `whoami`
+
+I'm a **Computer Science student and software developer** interested in the layer where application code meets systems.
+
+I enjoy building **backend systems, developer tooling, cloud-native software and full-stack products**, while going deeper into DSA, distributed systems and scalable architecture.
+
+```text
+Focus
+├── ⚙️ Backend & Systems
+├── ☁️ Cloud Native
+├── 🌐 Full Stack
+├── 🧠 Data Structures & Algorithms
+└── 🌍 Open Source
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Backend · Systems · Cloud
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 📄 [DocuSeal](https://github.com/parvarh26)
+
+**Document Approval & Stamping Platform**
+
+A full-stack platform for secure document workflows with RBAC, document uploads and server-side PDF processing.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Express`
+
+---
+
+### 🔐 Cryptic
+
+**Automated DAO Treasury Platform**
+
+A Web3 treasury platform focused on automated on-chain capital allocation, combining smart contracts with performance-focused backend logic.
+
+`Solidity` `Rust` `React` `Next.js` `Web3`
+
+---
+
+## 🌍 Open Source
+
+Currently contributing to the ecosystem around **cloud-native and distributed systems**.
+
+I've worked with:
+
+`Prometheus` · `OpenTelemetry` · `Apache Beam` · `OpenMRS`
+
+Things I've contributed to include:
+
+- PromQL / AST-related improvements
+- OpenTelemetry Collector networking & configuration
+- Apache Beam distributed pipeline code
+- Localization and testing infrastructure
+- Developer tooling and reliability improvements
+
+**8+ merged PRs across open-source projects.**
+
+---
+
 ## 🧠 Competitive Programming
 
-<p align="center">
-  <a href="https://leetcode.com/u/parvarhatia_26/">
-    <img src="https://img.shields.io/badge/LeetCode-parvarhatia__26-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://codeforces.com/profile/parvarh26">
-    <img src="https://img.shields.io/badge/Codeforces-parvarh26-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
-</p>
+```text
+LeetCode     → 250+ problems
+Codeforces   → Pupil
+```
 
-### 🟠 LeetCode
+I use competitive programming to sharpen **problem solving, algorithms and implementation skills**.
 
-<p align="center">
-  <a href="https://leetcode.com/u/parvarhatia_26/">
-    <img src="https://leetcard.jacoblin.cool/parvarhatia_26?theme=dark&font=baloo&ext=heatmap" width="500" />
-  </a>
-</p>
-
-<p align="center">
-  <b>198 Problems Solved</b> •
-  <b>1433 Contest Rating</b> •
-  <b>43 Day Max Streak</b> •
-  <b>152 Active Days</b>
-</p>
+[→ Codeforces](https://codeforces.com/profile/parvarh26)
 
 ---
 
-### 🔵 Codeforces
+## 🏆 Highlights
 
-<p align="center">
-  <a href="https://codeforces.com/profile/parvarh26">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=parvarh26&theme=dark" width="500" />
-  </a>
-</p>
-
-<p align="center">
-  <b>52 Problems Solved</b> •
-  <b>1174 Contest Rating</b> •
-  <b>Newbie</b> •
-  <b>34 Solved Last Month</b>
-</p>
+| | |
+|---|---|
+| 🥇 | **Top 5** — National 36-hour Hackathon |
+| 🥉 | **Top 3** — Zero to One 24-hour Hackathon |
+| 🌍 | **8+ merged Open Source PRs** |
+| 🧩 | **250+ LeetCode problems** |
+| 🟡 | **Codeforces Pupil** |
 
 ---
 
-# 💻 Tech Stack
+## 🔭 Currently Exploring
 
-### 👨‍💻 Languages
+```text
+Distributed Systems
+        ↓
+Cloud Native Architecture
+        ↓
+Backend Performance
+        ↓
+Scalable Software
+```
 
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-
-### 🌐 Web & Backend
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-%233982CE.svg?style=for-the-badge&logo=Prisma&logoColor=white)
-
-### 🛠️ Tools & DevOps
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
+**Always learning. Always building.**
 
 ---
 
-# 🏗️ Core Areas
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/System%20Design-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend%20Development-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST%20APIs-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Database%20Design-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Problem%20Solving-111827?style=for-the-badge" />
-</p>
+### `build → break → learn → rebuild`
 
----
+**Let's build something interesting.**
 
-# 📊 GitHub Stats
+[LinkedIn](https://www.linkedin.com/in/parv-arhatia/) ·
+[GitHub](https://github.com/parvarh26) ·
+[Codeforces](https://codeforces.com/profile/parvarh26) ·
+[Email](mailto:arhatiaparv789@gmail.com)
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=parvarh26&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true" height="180" />
-  <img src="https://streak-stats.demolab.com/?user=parvarh26&theme=shadow_blue&hide_border=false" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=parvarh26&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-> Check out my repositories for projects, experiments, and problem-solving solutions.
-
-<p align="center">
-  <a href="https://github.com/parvarh26?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/parv-arhatia/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/parvarh26">
-    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/parvarhatia_26/">
-    <img src="https://img.shields.io/badge/LeetCode-F89F1B.svg?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://codeforces.com/profile/parvarh26">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB.svg?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=parvarh26&label=Profile%20Views&color=2&style=flat" />
-</p>
-
-<p align="center">
-  <i>Always learning. Always building. 🚀</i>
-</p>
+</div>
