@@ -4,30 +4,38 @@
 
 ### `building software at the intersection of code & systems`
 
-\<br/>
+\<br>
 
-\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/parvarh26](https://github.com/parvarh26)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)"> \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/> \</a>
+\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/parvarh26](https://github.com/parvarh26)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)"> \<img src="[https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/> \</a>
 
 \</div>
 
 ---
 
+## `whoami`
+
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  PARV@DEV ~ $ whoami                                        │
+│  PARV@DEV ~ $ whoami                                         │
 │                                                              │
-│  Computer Science student • Software Developer              │
+│  Computer Science student • Software Developer               │
 │                                                              │
 │  I build backend systems, full-stack products,               │
-│  cloud-native software and open-source tooling.              │
+│  cloud-native software and open-source tooling.               │
 │                                                              │
-│  Currently obsessed with → systems • performance • scale     │
+│  Currently focused on → systems • performance • scale        │
 └──────────────────────────────────────────────────────────────┘
 ```
 
+---
+
 ## ⚡ `./focus`
 
-\<table> \<tr> \<td>⚙️ \<b>Backend\</b>\<br/>APIs · Architecture · Performance\</td> \<td>☁️ \<b>Cloud Native\</b>\<br/>Docker · Kubernetes · Observability\</td> \</tr> \<tr> \<td>🌍 \<b>Open Source\</b>\<br/>CNCF · Apache · Distributed Systems\</td> \<td>🧠 \<b>Problem Solving\</b>\<br/>DSA · Competitive Programming\</td> \</tr> \</table>
+\<table> \<tr> \<td>⚙️ \<b>Backend\</b>\<br>APIs · Architecture · Performance\</td> \<td>☁️ \<b>Cloud Native\</b>\<br>Docker · Kubernetes · Observability\</td> \</tr> \<tr> \<td>🌍 \<b>Open Source\</b>\<br>CNCF · Apache · Distributed Systems\</td> \<td>🧠 \<b>Problem Solving\</b>\<br>DSA · Competitive Programming\</td> \</tr> \</table>
 
 ---
 
@@ -57,9 +65,9 @@
 
 ## 🚀 `./projects`
 
-### [`01` — DocuSeal](https://github.com/parvarh26)
+### 📄 DocuSeal
 
-> **Document Approval & Stamping Platform**
+**Document Approval & Stamping Platform**
 
 A full-stack document workflow platform with **RBAC, secure uploads and server-side PDF processing**.
 
@@ -67,9 +75,9 @@ A full-stack document workflow platform with **RBAC, secure uploads and server-s
 
 ---
 
-### [`02` — Cryptic]
+### 🔐 Cryptic
 
-> **Automated DAO Treasury Platform**
+**Automated DAO Treasury Platform**
 
 A Web3 platform focused on **automated on-chain treasury allocation**, combining smart contracts with performance-focused backend logic.
 
@@ -79,7 +87,7 @@ A Web3 platform focused on **automated on-chain treasury allocation**, combining
 
 ## 🌍 `./open-source`
 
-### Currently contributing to the systems that power developers.
+### Contributing to the systems that power developers.
 
 **CNCF**
 
@@ -119,13 +127,13 @@ A Web3 platform focused on **automated on-chain treasury allocation**, combining
 
 ## 🧠 `./competitive-programming`
 
-**LeetCode** `250+ solved`
+**LeetCode** → `250+ solved`
 
-**Codeforces** `Pupil`
+**Codeforces** → `Pupil`
 
 I use competitive programming to sharpen algorithms, implementation and problem-solving skills.
 
-[**→ Codeforces**](https://codeforces.com/profile/parvarh26)
+[→ Codeforces](https://codeforces.com/profile/parvarh26)
 
 ---
 
@@ -145,22 +153,22 @@ contributing    → open source
 
 ### `build → break → understand → rebuild`
 
-\<br/>
+\<br>
 
 **If you're building something interesting, let's talk.**
 
-\<br/>
+\<br>
 
 \<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)">LinkedIn\</a>
-  •  
+ • 
 \<a href="[https://github.com/parvarh26](https://github.com/parvarh26)">GitHub\</a>
-  •  
+ • 
 \<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)">Codeforces\</a>
-  •  
+ • 
 \<a href="mailto\:arhatiaparv789\@gmail.com">Email\</a>
 
-\<br/>\<br/>
+\<br>\<br>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%"/>
 
 \</div>
