@@ -1,41 +1,38 @@
-\<div align="center">
+# 👋 Parv Arhatia
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=PARV%20ARHATIA&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20Systems%20%7C%20Open%20Source&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=180\&section=header\&text=PARV%20ARHATIA\&fontSize=52\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Systems%20%7C%20Open%20Source\&descAlignY=60\&animation=fadeIn)" width="100%"/>
+### Software Developer · Backend · Systems · Open Source
 
-### `building software at the intersection of code & systems`
+> Building software at the intersection of **code, systems & scale**.
 
-\<br>
-
-\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/parvarh26](https://github.com/parvarh26)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)"> \<img src="[https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/> \</a>
-
-\</div>
+[LinkedIn](https://www.linkedin.com/in/parv-arhatia/) · [GitHub](https://github.com/parvarh26) · [Codeforces](https://codeforces.com/profile/parvarh26)
 
 ---
 
 ## `whoami`
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  PARV@DEV ~ $ whoami                                         │
-│                                                              │
-│  Computer Science student • Software Developer               │
-│                                                              │
-│  I build backend systems, full-stack products,               │
-│  cloud-native software and open-source tooling.               │
-│                                                              │
-│  Currently focused on → systems • performance • scale        │
-└──────────────────────────────────────────────────────────────┘
+Computer Science student
+Software Developer
+Backend • Systems • Cloud Native • Open Source
+
+Currently focused on:
+→ distributed systems
+→ backend engineering
+→ performance & scalability
+→ DSA
 ```
 
 ---
 
 ## ⚡ `./focus`
 
-\<table> \<tr> \<td>⚙️ \<b>Backend\</b>\<br>APIs · Architecture · Performance\</td> \<td>☁️ \<b>Cloud Native\</b>\<br>Docker · Kubernetes · Observability\</td> \</tr> \<tr> \<td>🌍 \<b>Open Source\</b>\<br>CNCF · Apache · Distributed Systems\</td> \<td>🧠 \<b>Problem Solving\</b>\<br>DSA · Competitive Programming\</td> \</tr> \</table>
+| ⚙️ Backend | ☁️ Cloud Native |
+|---|---|
+| APIs · Architecture · Performance | Docker · Kubernetes · Observability |
+
+| 🌍 Open Source | 🧠 Problem Solving |
+|---|---|
+| CNCF · Apache · Distributed Systems | DSA · Competitive Programming |
 
 ---
 
@@ -45,11 +42,11 @@
 
 `Go` `C++` `Python` `TypeScript` `JavaScript` `Rust` `Solidity` `SQL`
 
-**Backend / Systems**
+**Backend & Systems**
 
 `Node.js` `Express` `PostgreSQL` `Redis` `REST APIs`
 
-**Cloud / DevOps**
+**Cloud & DevOps**
 
 `Docker` `Kubernetes` `Linux` `GitHub Actions` `CI/CD`
 
@@ -69,7 +66,7 @@
 
 **Document Approval & Stamping Platform**
 
-A full-stack document workflow platform with **RBAC, secure uploads and server-side PDF processing**.
+Full-stack document workflow platform with **RBAC, secure uploads and server-side PDF processing**.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Express`
 
@@ -79,7 +76,7 @@ A full-stack document workflow platform with **RBAC, secure uploads and server-s
 
 **Automated DAO Treasury Platform**
 
-A Web3 platform focused on **automated on-chain treasury allocation**, combining smart contracts with performance-focused backend logic.
+Web3 treasury platform focused on **automated on-chain treasury allocation**, combining smart contracts with performance-focused backend logic.
 
 `Solidity` `Rust` `React` `Next.js` `Web3`
 
@@ -87,7 +84,7 @@ A Web3 platform focused on **automated on-chain treasury allocation**, combining
 
 ## 🌍 `./open-source`
 
-### Contributing to the systems that power developers.
+Contributing to the systems that power developers.
 
 **CNCF**
 
@@ -103,12 +100,12 @@ A Web3 platform focused on **automated on-chain treasury allocation**, combining
 
 ```text
 8+ merged PRs
-        │
-        ├── AST / PromQL improvements
-        ├── OpenTelemetry Collector
-        ├── Distributed pipeline tooling
-        ├── Test infrastructure
-        └── Localization & developer tooling
+
+├── AST / PromQL improvements
+├── OpenTelemetry Collector
+├── Distributed pipeline tooling
+├── Test infrastructure
+└── Localization & developer tooling
 ```
 
 ---
@@ -131,9 +128,7 @@ A Web3 platform focused on **automated on-chain treasury allocation**, combining
 
 **Codeforces** → `Pupil`
 
-I use competitive programming to sharpen algorithms, implementation and problem-solving skills.
-
-[→ Codeforces](https://codeforces.com/profile/parvarh26)
+[→ Codeforces Profile](https://codeforces.com/profile/parvarh26)
 
 ---
 
@@ -149,26 +144,18 @@ contributing    → open source
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### `build → break → understand → rebuild`
 
-\<br>
-
 **If you're building something interesting, let's talk.**
 
-\<br>
+[LinkedIn](https://www.linkedin.com/in/parv-arhatia/)
+·
+[GitHub](https://github.com/parvarh26)
+·
+[Codeforces](https://codeforces.com/profile/parvarh26)
+·
+[Email](mailto:arhatiaparv789@gmail.com)
 
-\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)">LinkedIn\</a>
- • 
-\<a href="[https://github.com/parvarh26](https://github.com/parvarh26)">GitHub\</a>
- • 
-\<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)">Codeforces\</a>
- • 
-\<a href="mailto\:arhatiaparv789\@gmail.com">Email\</a>
-
-\<br>\<br>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+</div>
