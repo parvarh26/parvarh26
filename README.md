@@ -1,159 +1,166 @@
-<div align="center">
+\<div align="center">
 
-# 👋 Hey, I'm Parv Arhatia
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=PARV%20ARHATIA&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20Systems%20%7C%20Open%20Source&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=180\&section=header\&text=PARV%20ARHATIA\&fontSize=52\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Systems%20%7C%20Open%20Source\&descAlignY=60\&animation=fadeIn)" width="100%"/>
 
-### Software Developer · Systems · Backend · Open Source
+### `building software at the intersection of code & systems`
 
-**I build things, break things, understand why they broke — and then make them better.**
+\<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parv-arhatia/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/parvarh26)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/parvarh26)
+\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/parvarh26](https://github.com/parvarh26)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)"> \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/> \</a>
 
-</div>
+\</div>
 
 ---
-
-## `whoami`
-
-I'm a **Computer Science student and software developer** interested in the layer where application code meets systems.
-
-I enjoy building **backend systems, developer tooling, cloud-native software and full-stack products**, while going deeper into DSA, distributed systems and scalable architecture.
 
 ```text
-Focus
-├── ⚙️ Backend & Systems
-├── ☁️ Cloud Native
-├── 🌐 Full Stack
-├── 🧠 Data Structures & Algorithms
-└── 🌍 Open Source
+┌──────────────────────────────────────────────────────────────┐
+│  PARV@DEV ~ $ whoami                                        │
+│                                                              │
+│  Computer Science student • Software Developer              │
+│                                                              │
+│  I build backend systems, full-stack products,               │
+│  cloud-native software and open-source tooling.              │
+│                                                              │
+│  Currently obsessed with → systems • performance • scale     │
+└──────────────────────────────────────────────────────────────┘
 ```
 
----
+## ⚡ `./focus`
 
-## 🛠️ Tech Stack
-
-### Languages
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Backend · Systems · Cloud
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+\<table> \<tr> \<td>⚙️ \<b>Backend\</b>\<br/>APIs · Architecture · Performance\</td> \<td>☁️ \<b>Cloud Native\</b>\<br/>Docker · Kubernetes · Observability\</td> \</tr> \<tr> \<td>🌍 \<b>Open Source\</b>\<br/>CNCF · Apache · Distributed Systems\</td> \<td>🧠 \<b>Problem Solving\</b>\<br/>DSA · Competitive Programming\</td> \</tr> \</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 `./stack`
 
-### 📄 [DocuSeal](https://github.com/parvarh26)
+**Languages**
 
-**Document Approval & Stamping Platform**
+`Go` `C++` `Python` `TypeScript` `JavaScript` `Rust` `Solidity` `SQL`
 
-A full-stack platform for secure document workflows with RBAC, document uploads and server-side PDF processing.
+**Backend / Systems**
+
+`Node.js` `Express` `PostgreSQL` `Redis` `REST APIs`
+
+**Cloud / DevOps**
+
+`Docker` `Kubernetes` `Linux` `GitHub Actions` `CI/CD`
+
+**Observability**
+
+`Prometheus` `OpenTelemetry`
+
+**Frontend**
+
+`React` `Next.js` `TailwindCSS`
+
+---
+
+## 🚀 `./projects`
+
+### [`01` — DocuSeal](https://github.com/parvarh26)
+
+> **Document Approval & Stamping Platform**
+
+A full-stack document workflow platform with **RBAC, secure uploads and server-side PDF processing**.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Express`
 
 ---
 
-### 🔐 Cryptic
+### [`02` — Cryptic]
 
-**Automated DAO Treasury Platform**
+> **Automated DAO Treasury Platform**
 
-A Web3 treasury platform focused on automated on-chain capital allocation, combining smart contracts with performance-focused backend logic.
+A Web3 platform focused on **automated on-chain treasury allocation**, combining smart contracts with performance-focused backend logic.
 
 `Solidity` `Rust` `React` `Next.js` `Web3`
 
 ---
 
-## 🌍 Open Source
+## 🌍 `./open-source`
 
-Currently contributing to the ecosystem around **cloud-native and distributed systems**.
+### Currently contributing to the systems that power developers.
 
-I've worked with:
+**CNCF**
 
-`Prometheus` · `OpenTelemetry` · `Apache Beam` · `OpenMRS`
+`Prometheus` · `OpenTelemetry`
 
-Things I've contributed to include:
+**Apache Software Foundation**
 
-- PromQL / AST-related improvements
-- OpenTelemetry Collector networking & configuration
-- Apache Beam distributed pipeline code
-- Localization and testing infrastructure
-- Developer tooling and reliability improvements
+`Apache Beam`
 
-**8+ merged PRs across open-source projects.**
+**Other Open Source**
 
----
-
-## 🧠 Competitive Programming
+`OpenMRS` · `Sugar Labs`
 
 ```text
-LeetCode     → 250+ problems
-Codeforces   → Pupil
+8+ merged PRs
+        │
+        ├── AST / PromQL improvements
+        ├── OpenTelemetry Collector
+        ├── Distributed pipeline tooling
+        ├── Test infrastructure
+        └── Localization & developer tooling
 ```
 
-I use competitive programming to sharpen **problem solving, algorithms and implementation skills**.
-
-[→ Codeforces](https://codeforces.com/profile/parvarh26)
-
 ---
 
-## 🏆 Highlights
-
-| | |
-|---|---|
-| 🥇 | **Top 5** — National 36-hour Hackathon |
-| 🥉 | **Top 3** — Zero to One 24-hour Hackathon |
-| 🌍 | **8+ merged Open Source PRs** |
-| 🧩 | **250+ LeetCode problems** |
-| 🟡 | **Codeforces Pupil** |
-
----
-
-## 🔭 Currently Exploring
+## 🏆 `./achievements`
 
 ```text
-Distributed Systems
-        ↓
-Cloud Native Architecture
-        ↓
-Backend Performance
-        ↓
-Scalable Software
+🥇  Top 5   — National 36-hour Hackathon
+🥉  Top 3   — Zero to One 24-hour Hackathon
+🌍  8+      — Merged Open Source PRs
+🧩  250+    — LeetCode Problems
+🟡  Pupil   — Codeforces
 ```
-
-**Always learning. Always building.**
 
 ---
 
-<div align="center">
+## 🧠 `./competitive-programming`
 
-### `build → break → learn → rebuild`
+**LeetCode** `250+ solved`
 
-**Let's build something interesting.**
+**Codeforces** `Pupil`
 
-[LinkedIn](https://www.linkedin.com/in/parv-arhatia/) ·
-[GitHub](https://github.com/parvarh26) ·
-[Codeforces](https://codeforces.com/profile/parvarh26) ·
-[Email](mailto:arhatiaparv789@gmail.com)
+I use competitive programming to sharpen algorithms, implementation and problem-solving skills.
 
-</div>
+[**→ Codeforces**](https://codeforces.com/profile/parvarh26)
+
+---
+
+## 🔭 `./currently`
+
+```text
+learning        → distributed systems
+building        → backend & full-stack systems
+exploring       → cloud-native architecture
+improving       → DSA + competitive programming
+contributing    → open source
+```
+
+---
+
+\<div align="center">
+
+### `build → break → understand → rebuild`
+
+\<br/>
+
+**If you're building something interesting, let's talk.**
+
+\<br/>
+
+\<a href="[https://www.linkedin.com/in/parv-arhatia/](https://www.linkedin.com/in/parv-arhatia/)">LinkedIn\</a>
+  •  
+\<a href="[https://github.com/parvarh26](https://github.com/parvarh26)">GitHub\</a>
+  •  
+\<a href="[https://codeforces.com/profile/parvarh26](https://codeforces.com/profile/parvarh26)">Codeforces\</a>
+  •  
+\<a href="mailto\:arhatiaparv789\@gmail.com">Email\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)"/>
+
+\</div>
